@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="StyleAI - Your personal AI-powered fashion stylist. Upload a photo, get skin tone analysis, personalized outfit recommendations, color palettes, hairstyles, accessories and direct shopping links from Amazon, Myntra and Zara.">
+    <meta name="keywords" content="AI fashion stylist, skin tone analysis, personal styling, outfit recommendations, Groq AI, fashion AI">
+    <meta name="author" content="Rishabh - SmartBridge Project">
+    
+    <title>StyleAI - AI Powered Personal Fashion Stylist</title>
+    
+    <link rel="icon" href="/static/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <!-- Skip link for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header + Navigation -->
+    <header class="site-header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="#home">
+                    <span class="logo-text">Style</span><span class="logo-ai">AI</span>
+                </a>
+            </div>
+
+            <nav class="main-nav" aria-label="Main navigation">
+                <ul class="nav-list">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#how-it-works">How It Works</a></li>
+                    <li><a href="#try">Try It Now</a></li>
+                    <li><a href="#about">About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main content -->
+    <main id="main-content">
+
+        <!-- Hero Section -->
+        <section id="home" class="hero-section" aria-labelledby="hero-title">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 id="hero-title" class="hero-title">
+                        Your Personal <span class="highlight">AI Fashion Stylist</span>
+                    </h1>
+                    
+                    <p class="hero-subtitle">
+                        Upload a clear photo of your face and get instant, personalized styling recommendations 
+                        tailored to your skin tone, gender preference and latest fashion trends.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#try" class="btn btn-primary btn-large">
+                            <i class="fas fa-camera"></i> Start Styling Now
+                        </a>
+                        <a href="#how-it-works" class="btn btn-secondary btn-large">
+                            <i class="fas fa-info-circle"></i> How It Works
+                        </a>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number">10,000+</span>
+                            <span class="stat-label">Stylings Generated</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">4</span>
+                            <span class="stat-label">Skin Tone Categories</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Powered by Groq AI</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="section features-section" aria-labelledby="features-title">
+            <div class="container">
+                <h2 id="features-title" class="section-title">Why Choose StyleAI?</h2>
+                <p class="section-subtitle">Experience intelligent fashion guidance like never before</p>
+
+                <div class="features-grid">
+                    <article class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-camera-retro"></i></div>
+                        <h3>Instant Skin Tone Detection</h3>
+                        <p>Advanced face detection and color analysis to accurately identify your skin tone category (Fair, Medium, Olive, Deep).</p>
+                    </article>
+
+                    <article class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-palette"></i></div>
+                        <h3>Perfect Color Harmony</h3>
+                        <p>AI suggests flattering color palettes, outfits and accessories that complement your natural undertones.</p>
+                    </article>
+
+                    <article class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-shopping-bag"></i></div>
+                        <h3>Curated Shopping Links</h3>
+                        <p>Direct product recommendations from Amazon.in, Myntra, Zara — ready to buy and matched to your style.</p>
+                    </article>
+
+                    <article class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-scissors"></i></div>
+                        <h3>Complete Style Advice</h3>
+                        <p>Gender-specific outfits, hairstyle suggestions with maintenance tips, jewelry, watches and more.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works -->
+        <section id="how-it-works" class="section how-section" aria-labelledby="how-title">
+            <div class="container">
+                <h2 id="how-title" class="section-title">How StyleAI Works</h2>
+                <p class="section-subtitle">Get your perfect style in just 3 simple steps</p>
+
+                <div class="steps-container">
+                    <article class="step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h3>Upload Your Photo</h3>
+                            <p>Take a clear selfie or upload a good-quality face photo (JPG, PNG, WebP).</p>
+                        </div>
+                        <i class="fas fa-upload step-icon"></i>
+                    </article>
+
+                    <article class="step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h3>AI Analysis</h3>
+                            <p>Our system detects your skin tone and processes your gender preference.</p>
+                        </div>
+                        <i class="fas fa-brain step-icon"></i>
+                    </article>
+
+                    <article class="step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h3>Get Personalized Recommendations</h3>
+                            <p>Receive full styling advice with outfits, colors, hairstyle, accessories & shopping links.</p>
+                        </div>
+                        <i class="fas fa-check-circle step-icon"></i>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Upload & Results Section -->
+        <section id="try" class="section try-section" aria-labelledby="try-title">
+            <div class="container">
+                <h2 id="try-title" class="section-title">Try StyleAI Now</h2>
+                <p class="section-subtitle">Upload your photo and discover your perfect look</p>
+
+                <div class="upload-wrapper">
+                    <form id="upload-form" class="upload-form" aria-describedby="upload-instructions">
+                        <fieldset class="gender-fieldset">
+                            <legend>Select Gender</legend>
+                            <select id="gender-select" name="gender" required aria-required="true">
+                                <option value="">Choose gender...</option>
+                                <option value="Male">Male</option>
+                                <option value="Female">Female</option>
+                                <option value="prefer not to say">Prefer not to say</option>
+                            </select>
+                        </fieldset>
+
+                        <div class="dropzone" id="drop-zone" role="region" aria-label="Image upload area">
+                            <input 
+                                type="file" 
+                                id="file-input" 
+                                name="file" 
+                                accept="image/jpeg,image/png,image/webp" 
+                                hidden 
+                                required 
+                                aria-required="true"
+                            >
+                            
+                            <div class="dropzone-content">
+                                <i class="fas fa-cloud-upload-alt fa-5x"></i>
+                                <h3>Drag & drop your photo here</h3>
+                                <p>or <span class="highlight-text">click to browse</span></p>
+                                <small>Recommended: clear face photo • Max 10 MB • JPG, PNG, WebP</small>
+                            </div>
+
+                            <div id="preview-area" class="image-preview" aria-hidden="true">
+                                <img id="preview-img" alt="Photo preview" />
+                                <span id="filename-display" class="filename"></span>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-analyze" aria-label="Analyze photo and generate style recommendations">
+                            <i class="fas fa-magic"></i> Analyze & Get My Style
+                        </button>
+                    </form>
+
+                    <!-- Loading state -->
+                    <div id="loading-state" class="loading-container" role="status" aria-live="polite" hidden>
+                        <div class="spinner" aria-hidden="true"></div>
+                        <h3>Analyzing your photo...</h3>
+                        <p>Skin tone detection • Style generation • Product matching</p>
+                    </div>
+
+                    <!-- Results area -->
+                    <div id="results-area" class="results-area" hidden>
+                        <div class="results-header">
+                            <h2>Your Personalized Style Profile</h2>
+                            <button id="new-photo-btn" type="button" class="btn btn-secondary btn-small">
+                                <i class="fas fa-redo"></i> Try Another Photo
+                            </button>
+                        </div>
+
+                        <div class="skin-info-panel">
+                            <p><strong>Skin Tone Detected:</strong> <span id="skin-tone-result"></span></p>
+                            <p><strong>RGB Value:</strong> <span id="rgb-result"></span></p>
+                        </div>
+
+                        <div id="recommendations-container" class="recommendations-grid"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about-section" aria-labelledby="about-title">
+            <div class="container">
+                <h2 id="about-title" class="section-title">About StyleAI</h2>
+
+                <div class="about-layout">
+                    <div class="about-text">
+                        <p>StyleAI is an intelligent fashion styling platform built for the modern user. It combines fast AI inference from <strong>Groq</strong> (LLaMA 3.3 70B model) with advanced image processing to deliver accurate, personalized styling recommendations.</p>
+                        <p>Whether you're preparing for a formal event, office look, casual day out or party, StyleAI helps you look your best by matching colors, outfits and accessories to your unique skin tone and preferences.</p>
+                    </div>
+
+                    <div class="tech-stack">
+                        <h3>Built With</h3>
+                        <ul class="tech-list">
+                            <li><strong>Backend:</strong> Flask (Python)</li>
+                            <li><strong>AI Engine:</strong> Groq + LLaMA 3.3 70B</li>
+                            <li><strong>Image Processing:</strong> OpenCV & Pillow</li>
+                            <li><strong>Frontend:</strong> HTML5, CSS3, Vanilla JavaScript</li>
+                            <li><strong>Deployment Ready:</strong> Local & Cloud</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <div class="logo">
+                    <span class="logo-text">Style</span><span class="logo-ai">AI</span>
+                </div>
+                <p>AI-Powered Personal Fashion Stylist</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#try">Try Now</a></li>
+                    <li><a href="#about">About</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-meta">
+                <p>© 2026 StyleAI • SmartBridge Project</p>
+                <p>Powered by Groq AI • Made with passion for fashion & technology</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
